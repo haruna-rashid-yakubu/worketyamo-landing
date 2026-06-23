@@ -1,0 +1,265 @@
+{
+  "version": 4,
+  "stats": [
+    { "id": "founded", "n": "2020", "suffix": "", "label": { "fr": "Année de fondation", "en": "Founded" } },
+    { "id": "students", "n": "200", "suffix": "+", "label": { "fr": "Étudiants formés avec succès", "en": "Students successfully trained" } },
+    { "id": "certs", "n": "300", "suffix": "+", "label": { "fr": "Certifications & attestations décernées", "en": "Certifications & credentials awarded" } },
+    { "id": "power", "n": "100", "suffix": "%", "label": { "fr": "Énergie sécurisée (solaire anti-délestage)", "en": "Secured power (solar anti-outage)" } }
+  ],
+  "programs": [
+    {
+      "slug": "developpement-web-fullstack",
+      "icon": "application--web",
+      "featured": true,
+      "tag": { "fr": "Développement", "en": "Development" },
+      "title": { "fr": "Développement Web Fullstack", "en": "Fullstack Web Development" },
+      "tagline": { "fr": "Concevez des applications web complètes, de la maquette à la production.", "en": "Build complete web applications, from mockup to production." },
+      "level": { "fr": "Débutant +", "en": "Beginner +" },
+      "duration": { "fr": "6–9 mois", "en": "6–9 months" },
+      "format": { "fr": "Continu ou bootcamp", "en": "Continuous or bootcamp" },
+      "overview": { "fr": "Un parcours fondamental, très orienté pratique, qui vous mène du HTML/CSS aux applications fullstack déployées en production.", "en": "A foundational, highly practical track taking you from HTML/CSS to fullstack apps deployed in production." },
+      "objectives": [
+        { "fr": "Maîtriser le front-end moderne et les interfaces réactives", "en": "Master modern front-end and responsive interfaces" },
+        { "fr": "Construire des API et gérer des bases de données", "en": "Build APIs and manage databases" },
+        { "fr": "Déployer une application complète en production", "en": "Deploy a complete application to production" },
+        { "fr": "Constituer un portfolio présentable à un recruteur", "en": "Build a portfolio you can show a recruiter" }
+      ],
+      "audience": { "fr": "Débutants motivés, étudiants et personnes en reconversion qui veulent devenir développeurs web.", "en": "Motivated beginners, students and career-switchers who want to become web developers." },
+      "prerequisites": [
+        { "fr": "Aucune base en programmation requise", "en": "No prior programming experience required" },
+        { "fr": "Un ordinateur portable recommandé", "en": "A laptop recommended" }
+      ],
+      "modules": [
+        { "title": { "fr": "Fondations du web", "en": "Web foundations" }, "items": [
+          { "fr": "HTML, CSS, mise en page responsive", "en": "HTML, CSS, responsive layout" },
+          { "fr": "JavaScript moderne (ES6+)", "en": "Modern JavaScript (ES6+)" },
+          { "fr": "Git & collaboration", "en": "Git & collaboration" }
+        ]},
+        { "title": { "fr": "Front-end moderne", "en": "Modern front-end" }, "items": [
+          { "fr": "Composants & état (React)", "en": "Components & state (React)" },
+          { "fr": "Interfaces réactives", "en": "Responsive interfaces" },
+          { "fr": "Consommation d'API", "en": "API consumption" }
+        ]},
+        { "title": { "fr": "Back-end & données", "en": "Back-end & data" }, "items": [
+          { "fr": "API REST (Node.js)", "en": "REST APIs (Node.js)" },
+          { "fr": "Bases SQL & NoSQL", "en": "SQL & NoSQL databases" },
+          { "fr": "Authentification & sécurité", "en": "Authentication & security" }
+        ]},
+        { "title": { "fr": "Projet de fin de parcours", "en": "Capstone project" }, "items": [
+          { "fr": "Application complète, encadrée", "en": "Full app, mentored" },
+          { "fr": "Déploiement en production", "en": "Production deployment" },
+          { "fr": "Portfolio présentable", "en": "Presentable portfolio" }
+        ]}
+      ],
+      "certification": { "fr": "Attestation Worketyamo + projet déployé", "en": "Worketyamo credential + deployed project" },
+      "careers": [
+        { "fr": "Développeur front-end", "en": "Front-end developer" },
+        { "fr": "Développeur fullstack junior", "en": "Junior fullstack developer" },
+        { "fr": "Intégrateur web", "en": "Web integrator" }
+      ]
+    },
+    {
+      "slug": "cloud-devops",
+      "icon": "cloud",
+      "featured": true,
+      "tag": { "fr": "Infrastructure", "en": "Infrastructure" },
+      "title": { "fr": "Cloud & DevOps", "en": "Cloud & DevOps" },
+      "tagline": { "fr": "Déployez, automatisez et opérez des infrastructures cloud robustes.", "en": "Deploy, automate and operate robust cloud infrastructure." },
+      "level": { "fr": "Intermédiaire", "en": "Intermediate" },
+      "duration": { "fr": "6–9 mois", "en": "6–9 months" },
+      "format": { "fr": "Continu ou bootcamp", "en": "Continuous or bootcamp" },
+      "overview": { "fr": "Un parcours en forte demande qui vous prépare aux métiers de l'infrastructure moderne et aux certifications AWS les plus reconnues du marché.", "en": "A high-demand track preparing you for modern infrastructure roles and the market's most recognized AWS certifications." },
+      "objectives": [
+        { "fr": "Comprendre l'architecture cloud et le réseau", "en": "Understand cloud architecture and networking" },
+        { "fr": "Automatiser le déploiement avec l'IaC et le CI/CD", "en": "Automate deployment with IaC and CI/CD" },
+        { "fr": "Conteneuriser et orchestrer des applications", "en": "Containerize and orchestrate applications" },
+        { "fr": "Préparer une certification AWS reconnue", "en": "Prepare for a recognized AWS certification" }
+      ],
+      "audience": { "fr": "Profils techniques souhaitant se spécialiser dans le cloud, l'automatisation et l'exploitation.", "en": "Technical profiles who want to specialise in cloud, automation and operations." },
+      "prerequisites": [
+        { "fr": "Aisance avec un ordinateur et la logique", "en": "Comfortable with computers and logic" },
+        { "fr": "Notions de ligne de commande appréciées", "en": "Command-line basics a plus" }
+      ],
+      "modules": [
+        { "title": { "fr": "Fondations cloud & Linux", "en": "Cloud & Linux foundations" }, "items": [
+          { "fr": "Concepts cloud & réseau", "en": "Cloud & networking concepts" },
+          { "fr": "Ligne de commande Linux", "en": "Linux command line" },
+          { "fr": "Services AWS de base", "en": "Core AWS services" }
+        ]},
+        { "title": { "fr": "Conteneurs & automatisation", "en": "Containers & automation" }, "items": [
+          { "fr": "Docker & orchestration", "en": "Docker & orchestration" },
+          { "fr": "Infrastructure as Code (Terraform)", "en": "Infrastructure as Code (Terraform)" },
+          { "fr": "Scripting & automatisation", "en": "Scripting & automation" }
+        ]},
+        { "title": { "fr": "CI/CD & supervision", "en": "CI/CD & monitoring" }, "items": [
+          { "fr": "Pipelines d'intégration continue", "en": "Continuous integration pipelines" },
+          { "fr": "Déploiement automatisé", "en": "Automated deployment" },
+          { "fr": "Logs, métriques & alertes", "en": "Logs, metrics & alerts" }
+        ]},
+        { "title": { "fr": "Préparation certification", "en": "Certification prep" }, "items": [
+          { "fr": "Examens blancs encadrés", "en": "Mentored mock exams" },
+          { "fr": "Architecture & bonnes pratiques", "en": "Architecture & best practices" },
+          { "fr": "Projet d'infrastructure réel", "en": "Real infrastructure project" }
+        ]}
+      ],
+      "certification": { "fr": "AWS Solutions Architect (Associate & Pro) · AWS DevOps Engineer", "en": "AWS Solutions Architect (Associate & Pro) · AWS DevOps Engineer" },
+      "careers": [
+        { "fr": "Ingénieur cloud", "en": "Cloud engineer" },
+        { "fr": "Ingénieur DevOps", "en": "DevOps engineer" },
+        { "fr": "Administrateur systèmes", "en": "Systems administrator" }
+      ]
+    },
+    {
+      "slug": "python",
+      "icon": "code",
+      "featured": false,
+      "tag": { "fr": "Programmation", "en": "Programming" },
+      "title": { "fr": "Python", "en": "Python" },
+      "tagline": { "fr": "Apprenez le langage le plus polyvalent, de l'automatisation aux données.", "en": "Learn the most versatile language, from automation to data." },
+      "level": { "fr": "Débutant", "en": "Beginner" },
+      "duration": { "fr": "10–14 semaines", "en": "10–14 weeks" },
+      "format": { "fr": "Continu ou en ligne", "en": "Continuous or online" },
+      "overview": { "fr": "Un programme accessible pour acquérir des bases solides en Python et l'appliquer à l'automatisation, au scripting et à la manipulation de données.", "en": "An accessible program to build solid Python foundations and apply them to automation, scripting and data handling." },
+      "objectives": [
+        { "fr": "Écrire un code Python clair et structuré", "en": "Write clear, structured Python code" },
+        { "fr": "Automatiser des tâches répétitives", "en": "Automate repetitive tasks" },
+        { "fr": "Manipuler et analyser des données simples", "en": "Handle and analyse simple datasets" }
+      ],
+      "audience": { "fr": "Grands débutants et profils non techniques souhaitant une première compétence concrète en programmation.", "en": "Complete beginners and non-technical profiles wanting a first concrete programming skill." },
+      "prerequisites": [{ "fr": "Aucun prérequis", "en": "No prerequisites" }],
+      "modules": [
+        { "title": { "fr": "Bases du langage", "en": "Language basics" }, "items": [
+          { "fr": "Variables, types, conditions, boucles", "en": "Variables, types, conditions, loops" },
+          { "fr": "Fonctions & structures de données", "en": "Functions & data structures" }
+        ]},
+        { "title": { "fr": "Aller plus loin", "en": "Going further" }, "items": [
+          { "fr": "Fichiers, modules & bibliothèques", "en": "Files, modules & libraries" },
+          { "fr": "Automatisation & scripting", "en": "Automation & scripting" }
+        ]},
+        { "title": { "fr": "Mini-projet", "en": "Mini-project" }, "items": [
+          { "fr": "Un outil concret de bout en bout", "en": "A concrete end-to-end tool" }
+        ]}
+      ],
+      "certification": { "fr": "Attestation Worketyamo", "en": "Worketyamo credential" },
+      "careers": [
+        { "fr": "Automatisation & scripting", "en": "Automation & scripting" },
+        { "fr": "Première étape vers la data ou le web", "en": "A first step toward data or web" }
+      ]
+    },
+    {
+      "slug": "cybersecurite",
+      "icon": "view",
+      "featured": false,
+      "tag": { "fr": "Sécurité", "en": "Security" },
+      "title": { "fr": "Cybersécurité", "en": "Cybersecurity" },
+      "tagline": { "fr": "Comprenez les menaces et apprenez à protéger systèmes et données.", "en": "Understand threats and learn to protect systems and data." },
+      "level": { "fr": "Intermédiaire", "en": "Intermediate" },
+      "duration": { "fr": "4–5 mois", "en": "4–5 months" },
+      "format": { "fr": "Continu ou bootcamp", "en": "Continuous or bootcamp" },
+      "overview": { "fr": "Une initiation solide aux fondamentaux de la sécurité informatique : menaces, défense, bonnes pratiques et hygiène numérique pour des environnements réels.", "en": "A solid introduction to information-security fundamentals: threats, defense, best practices and digital hygiene for real environments." },
+      "objectives": [
+        { "fr": "Identifier les menaces et vulnérabilités courantes", "en": "Identify common threats and vulnerabilities" },
+        { "fr": "Mettre en place des défenses de base", "en": "Put basic defenses in place" },
+        { "fr": "Adopter une bonne hygiène de sécurité", "en": "Adopt good security hygiene" }
+      ],
+      "audience": { "fr": "Profils techniques et administrateurs voulant intégrer la sécurité à leur pratique.", "en": "Technical profiles and administrators who want to build security into their practice." },
+      "prerequisites": [{ "fr": "Bases en systèmes et réseaux", "en": "Systems and networking basics" }],
+      "modules": [
+        { "title": { "fr": "Fondamentaux de la sécurité", "en": "Security fundamentals" }, "items": [
+          { "fr": "Menaces, risques & vulnérabilités", "en": "Threats, risks & vulnerabilities" },
+          { "fr": "Cryptographie de base", "en": "Basic cryptography" }
+        ]},
+        { "title": { "fr": "Défense & protection", "en": "Defense & protection" }, "items": [
+          { "fr": "Sécurité réseau & systèmes", "en": "Network & systems security" },
+          { "fr": "Gestion des accès & des identités", "en": "Access & identity management" }
+        ]},
+        { "title": { "fr": "Pratique & sensibilisation", "en": "Practice & awareness" }, "items": [
+          { "fr": "Scénarios d'incident encadrés", "en": "Mentored incident scenarios" },
+          { "fr": "Hygiène numérique en entreprise", "en": "Digital hygiene in organisations" }
+        ]}
+      ],
+      "certification": { "fr": "Attestation Worketyamo", "en": "Worketyamo credential" },
+      "careers": [
+        { "fr": "Analyste sécurité junior", "en": "Junior security analyst" },
+        { "fr": "Administrateur orienté sécurité", "en": "Security-minded administrator" }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "slug": "200-talents-formes",
+      "category": { "fr": "Académie", "en": "Academy" },
+      "date": "2024-11-18",
+      "readTime": 4,
+      "author": { "fr": "L'équipe Worketyamo", "en": "The Worketyamo team" },
+      "title": { "fr": "200 talents formés : ce que nous avons appris", "en": "200 talents trained: what we've learned" },
+      "excerpt": { "fr": "Quatre ans après nos débuts, retour sur les enseignements qui façonnent notre pédagogie et nos parcours vers l'emploi.", "en": "Four years in, a look back at the lessons shaping our teaching and our paths to employment." },
+      "body": [
+        { "type": "p", "fr": "Depuis 2020, plus de 200 étudiants ont traversé nos programmes et plus de 300 certifications ont été décernées.", "en": "Since 2020, more than 200 students have gone through our programs and over 300 certifications have been awarded." },
+        { "type": "h", "fr": "La pratique avant tout", "en": "Practice first" },
+        { "type": "p", "fr": "Les étudiants progressent le plus vite lorsqu'ils construisent. Nos parcours sont organisés autour de projets réels, encadrés par des ingénieurs en activité.", "en": "Students progress fastest when they build. Our tracks are organised around real projects, guided by working engineers." },
+        { "type": "h", "fr": "Le mentorat change tout", "en": "Mentorship changes everything" },
+        { "type": "p", "fr": "Un retour précis sur son code, au bon moment, accélère l'apprentissage plus que n'importe quel contenu.", "en": "Precise feedback on your code, at the right moment, accelerates learning more than any content." },
+        { "type": "quote", "fr": "On n'apprend pas à coder en regardant : on apprend en livrant.", "en": "You don't learn to code by watching — you learn by shipping." }
+      ]
+    },
+    {
+      "slug": "energie-solaire-anti-delestage",
+      "category": { "fr": "Infrastructure", "en": "Infrastructure" },
+      "date": "2024-09-05",
+      "readTime": 3,
+      "author": { "fr": "L'équipe Worketyamo", "en": "The Worketyamo team" },
+      "title": { "fr": "Énergie solaire : des cours qui ne s'arrêtent jamais", "en": "Solar power: classes that never stop" },
+      "excerpt": { "fr": "Pour garantir la continuité de l'apprentissage, nous avons sécurisé notre énergie avec un système solaire anti-délestage.", "en": "To guarantee continuous learning, we secured our power with a solar anti-outage system." },
+      "body": [
+        { "type": "p", "fr": "Les coupures de courant sont l'un des principaux obstacles à la formation tech dans la région.", "en": "Power cuts are one of the main obstacles to tech training in the region." },
+        { "type": "h", "fr": "Un investissement dans la fiabilité", "en": "An investment in reliability" },
+        { "type": "p", "fr": "Au-delà du confort, c'est une question de sérieux : on ne peut pas viser l'excellence si l'infrastructure lâche en pleine session.", "en": "Beyond comfort, it's about rigor: you can't aim for excellence if the infrastructure fails mid-session." }
+      ]
+    }
+  ],
+  "testimonials": [
+    { "featured": true, "track": { "fr": "Cloud & DevOps", "en": "Cloud & DevOps" }, "name": "Diane K.", "role": { "fr": "Ingénieure Cloud · Promotion 2023", "en": "Cloud Engineer · Class of 2023" }, "quote": { "fr": "Je suis arrivé sans aucune base en cloud. En quelques mois, j'ai décroché ma certification AWS et rejoint l'équipe d'IT Engineering Factory comme ingénieur.", "en": "I arrived with zero cloud background. In a few months I earned my AWS certification and joined the IT Engineering Factory team as an engineer." } },
+    { "featured": false, "track": { "fr": "Dév. Web Fullstack", "en": "Fullstack Web" }, "name": "Aïcha M.", "role": { "fr": "Développeuse front-end", "en": "Front-end developer" }, "quote": { "fr": "Les projets réels font toute la différence. J'ai construit un vrai portfolio et décroché mon premier emploi de développeuse.", "en": "The real projects make all the difference. I built an actual portfolio and landed my first developer job." } },
+    { "featured": false, "track": { "fr": "Cloud & DevOps", "en": "Cloud & DevOps" }, "name": "Samuel T.", "role": { "fr": "Administrateur cloud", "en": "Cloud administrator" }, "quote": { "fr": "La préparation à la certification AWS était sérieuse et concrète. J'ai réussi l'examen Associate du premier coup.", "en": "The AWS certification prep was serious and hands-on. I passed the Associate exam on my first try." } },
+    { "featured": false, "track": { "fr": "Bootcamp", "en": "Bootcamp" }, "name": "Larissa F.", "role": { "fr": "Développeuse fullstack", "en": "Fullstack developer" }, "quote": { "fr": "En quelques semaines intensives, je suis passée de débutante à capable de livrer une application complète.", "en": "In a few intensive weeks I went from beginner to able to ship a complete application." } }
+  ],
+  "team": [
+    { "name": "Idriss-François Eliguene", "role": { "fr": "Fondateur / CEO", "en": "Founder / CEO" }, "bio": { "fr": "A fondé Worketyamo pour combler le déficit de compétences IT en Afrique, fort d'une vaste expérience en gestion de projets technologiques et en formation.", "en": "Founded Worketyamo to close Africa's IT skills gap, backed by extensive experience in technology project management and training." } },
+    { "name": "Essi Sylviane Catherine", "role": { "fr": "Associée / Program Manager", "en": "Partner / Program Manager" }, "bio": { "fr": "Coordonne les formations et veille à l'alignement avec les besoins des étudiants et du marché.", "en": "Coordinates training and ensures alignment with the needs of students and the market." } },
+    { "name": "Haruna Rashid Yakubu", "role": { "fr": "Associé / COO", "en": "Partner / COO" }, "bio": { "fr": "Expert en formation IT, dirige les opérations et assure la qualité des programmes de formation au quotidien.", "en": "An IT training expert, he leads operations and ensures the quality of training programs day to day." } },
+    { "name": "Mohaman Adama", "role": { "fr": "Conseiller / Coordonnateur principal", "en": "Advisor / Lead Coordinator" }, "bio": { "fr": "Gère la coordination des opérations quotidiennes, assurant l'efficacité et la fluidité des activités de l'académie.", "en": "Manages day-to-day operational coordination, ensuring the academy's activities run smoothly and efficiently." } }
+  ],
+  "faq": [
+    { "group": { "fr": "Admissions", "en": "Admissions" }, "q": { "fr": "Faut-il déjà savoir coder pour candidater ?", "en": "Do I need to know how to code to apply?" }, "a": { "fr": "Non. Nos parcours fondamentaux sont conçus pour les grands débutants. Ce qui compte, c'est la motivation, la rigueur et la capacité à apprendre dans la durée.", "en": "No. Our foundational tracks are built for complete beginners. What matters is motivation, discipline and the ability to keep learning over time." } },
+    { "group": { "fr": "Admissions", "en": "Admissions" }, "q": { "fr": "Quel est le processus de candidature ?", "en": "What is the application process?" }, "a": { "fr": "Vous remplissez le formulaire de candidature en ligne. Notre équipe l'étudie, puis vous êtes invité à un court entretien d'orientation.", "en": "You complete the online application form. Our team reviews it, then invites you to a short orientation interview." } },
+    { "group": { "fr": "Programmes", "en": "Programs" }, "q": { "fr": "Quels parcours proposez-vous ?", "en": "Which tracks do you offer?" }, "a": { "fr": "Deux parcours phares : Développement Web Fullstack et Cloud & DevOps.", "en": "Two flagship tracks: Fullstack Web Development and Cloud & DevOps." } },
+    { "group": { "fr": "Certifications", "en": "Certifications" }, "q": { "fr": "Quelles certifications puis-je préparer ?", "en": "Which certifications can I prepare for?" }, "a": { "fr": "Le parcours Cloud & DevOps prépare aux certifications AWS Solutions Architect et AWS DevOps Engineer.", "en": "The Cloud & DevOps track prepares you for AWS Solutions Architect and AWS DevOps Engineer certifications." } },
+    { "group": { "fr": "Pratique", "en": "Practical" }, "q": { "fr": "Combien coûte une formation ?", "en": "How much does training cost?" }, "a": { "fr": "Worketyamo est une initiative éducative à but non lucratif : notre priorité est l'accessibilité, pas le profit.", "en": "Worketyamo is a non-profit education initiative: our priority is accessibility, not profit." } }
+  ],
+  "careers": [
+    { "title": { "fr": "Ingénieur·e Fullstack (React / Node.js)", "en": "Fullstack Engineer (React / Node.js)" }, "kind": "cdi", "type": { "fr": "CDI", "en": "Permanent" }, "team": "dev", "teamLabel": { "fr": "Équipe Développement", "en": "Development team" }, "icon": "code", "location": { "fr": "Yaoundé · Hybride", "en": "Yaoundé · Hybrid" }, "email": "jobs@itengineering.cm" },
+    { "title": { "fr": "Ingénieur·e Cloud & DevOps (AWS)", "en": "Cloud & DevOps Engineer (AWS)" }, "kind": "cdi", "type": { "fr": "CDI", "en": "Permanent" }, "team": "cloud", "teamLabel": { "fr": "Équipe Infrastructure", "en": "Infrastructure team" }, "icon": "cloud", "location": { "fr": "Yaoundé", "en": "Yaoundé" }, "email": "jobs@itengineering.cm" },
+    { "title": { "fr": "Stage — Développement web", "en": "Internship — Web development" }, "kind": "stage", "type": { "fr": "Stage", "en": "Internship" }, "team": "stage", "teamLabel": { "fr": "3 à 6 mois", "en": "3 to 6 months" }, "icon": "time", "location": { "fr": "Yaoundé", "en": "Yaoundé" }, "email": "jobs@itengineering.cm" }
+  ],
+  "casestudies": [
+    { "cat": "web", "catLabel": { "fr": "Web", "en": "Web" }, "sector": { "fr": "E-commerce", "en": "E-commerce" }, "title": { "fr": "Marketplace B2C nationale", "en": "Nationwide B2C marketplace" }, "description": { "fr": "Place de marché reliant commerçants locaux et acheteurs, avec paiement intégré et logistique de livraison.", "en": "A marketplace connecting local merchants and buyers, with integrated payment and delivery logistics." }, "tech": ["React", "Node.js", "PostgreSQL"] },
+    { "cat": "mobile", "catLabel": { "fr": "Mobile", "en": "Mobile" }, "sector": { "fr": "Fintech", "en": "Fintech" }, "title": { "fr": "Application de paiement mobile", "en": "Mobile payment app" }, "description": { "fr": "Application multiplateforme de transfert d'argent et de paiement marchand, optimisée pour les réseaux locaux.", "en": "Cross-platform money transfer and merchant payment app, optimized for local networks." }, "tech": ["Flutter", "Firebase", "REST API"] },
+    { "cat": "cloud", "catLabel": { "fr": "Cloud", "en": "Cloud" }, "sector": { "fr": "Infrastructure", "en": "Infrastructure" }, "title": { "fr": "Migration & automatisation cloud", "en": "Cloud migration & automation" }, "description": { "fr": "Migration d'un système monolithique vers une architecture cloud avec pipelines CI/CD et supervision.", "en": "Migration of a monolithic system to a cloud architecture with CI/CD pipelines and monitoring." }, "tech": ["AWS", "Terraform", "Docker"] }
+  ],
+  "site": {
+    "contact": {
+      "email": "contact@worketyamo.com",
+      "phone": "+237 655 193 530",
+      "address": { "fr": "Yaoundé, Cameroun", "en": "Yaoundé, Cameroon" },
+      "hours": { "fr": "Lun–Ven · 8h–18h", "en": "Mon–Fri · 8am–6pm" }
+    },
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/worketyamo",
+      "facebook": "https://www.facebook.com/worketyamo",
+      "whatsapp": "+237655193530"
+    },
+    "applyEmail": "jobs@itengineering.cm"
+  },
+  "applications": []
+}

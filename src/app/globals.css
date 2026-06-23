@@ -1,0 +1,13 @@
+/* Worketyamo — global styles */
+@import '../styles/carbon-foundations.css';
+@import '../styles/site.css';
+@import '../styles/worketyamo.css';
+
+/* Carbon admin styles are imported in admin layout */
+
+/* Next.js App Router fixes */
+html {
+  height: 100%;
+}
+
+/* Ensure no Tailwind conflicts */

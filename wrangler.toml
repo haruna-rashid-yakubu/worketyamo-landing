@@ -1,0 +1,17 @@
+name = "worketyamo"
+main = ".open-next/worker.js"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = ".open-next/assets"
+binding = "ASSETS"
+
+[[kv_namespaces]]
+binding = "WKT_DATA"
+id = "PLACEHOLDER_REPLACE_AFTER_CREATE"
+
+[vars]
+NEXT_PUBLIC_IEF_URL = "https://itengineering.cm"
+JWT_SECRET = "change-this-in-production"
+ADMIN_PASSWORD = "worketyamo"
